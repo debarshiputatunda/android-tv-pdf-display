@@ -1,0 +1,15 @@
+.DS_Store
+.gradle/
+.idea/
+.kotlin/
+.superpowers/
+**/build/
+local.properties
+*.iml
+captures/
+tmp/
+externalNativeBuild/
+.cxx/
+__pycache__/
+*.pyc
+signing/

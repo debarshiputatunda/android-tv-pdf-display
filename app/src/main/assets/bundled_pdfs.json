@@ -1,0 +1,9 @@
+[
+  {
+    "id": "setup-guide",
+    "title": "Android TV PDF Display Setup Guide",
+    "asset": "pdfs/android_tv_pdf_display_setup_guide.pdf",
+    "order": 0,
+    "selectedByDefault": true
+  }
+]

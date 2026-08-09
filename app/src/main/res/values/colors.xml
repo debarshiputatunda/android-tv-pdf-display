@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="display_navy">#0B172A</color>
+    <color name="display_blue">#2F7DE1</color>
+    <color name="display_teal">#2AB7A9</color>
+    <color name="display_pale">#EEF4FA</color>
+    <color name="player_background">#111D2F</color>
+</resources>
